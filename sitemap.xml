@@ -94,6 +94,20 @@
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
+    <loc>https://heykana.app/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heykana.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heykana.app/guides/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heykana.app/guides/"/>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://heykana.app/guides/ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://heykana.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://heykana.app/guides/ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://heykana.app/guides/"/>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
     <loc>https://heykana.app/press/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
