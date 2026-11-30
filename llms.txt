@@ -10,7 +10,7 @@ Kana is not a desktop pet that only shows status, not a chat window you open, an
 - Platform: macOS 13 or later, Apple silicon (M1 or newer). Windows version in progress (no date).
 - Brain: Kana thinks with Claude Code on this Mac. You need a Claude Pro or Max plan, or an API key. AI usage is not included in Kana's price.
 - Price: US$19.00 launch price (regular US$24.00), one-time purchase, no subscription. Up to 3 Macs per license key. All 1.x updates included. 13 outfits.
-- No free trial. Full refund within 14 days, no questions asked. Payment by Polar.
+- 7-day free trial: download and open, no card needed; when it ends, enter a license key to keep going (files and memories stay). Full refund within 14 days of purchase, no questions asked. Payment by Polar.
 - Languages: Korean and English.
 - Privacy: Kana has no server of its own; requests go from your Mac straight to your Anthropic account.
 - Safety: sending, paying and deleting always stop at an approval card first.

@@ -192,7 +192,7 @@
      "name": "Is there a free trial?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Instead, you can get a full refund within 14 days of purchase, no questions asked. Refund policy"
+      "text": "Yes, 7 days. Download Kana and open it, no card needed. When the trial ends, enter a license key to keep going; your files and memories stay. You can also get a full refund within 14 days of purchase, no questions asked. Refund policy"
      }
     },
     {
@@ -200,7 +200,7 @@
      "name": "How do I install it?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "After checkout, download Kana-2026.11.27.dmg, open it, and drag Kana into your Applications folder. Enter your license key the first time you open it."
+      "text": "Download the Kana DMG, open it, and drag Kana into your Applications folder. The 7-day trial starts the first time you open it; after you buy, enter your license key."
      }
     },
     {
@@ -401,7 +401,7 @@ html.og .nav,html.og .hero .btns,html.og .hero .note{display:none}html.og .say{a
 .tp li{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:22px 22px 20px;line-height:1.55;font-size:var(--t-small);color:#2c2c33}
 .tp b{display:block;margin-bottom:6px;font-size:var(--t-body);color:var(--ink)}
 @media (max-width:860px){.tp{grid-template-columns:1fr}}
-@media (max-width:640px){.rw thead{display:none}.rw tr{display:block;border-top:2px solid var(--line);padding:14px 18px}.rw tbody tr:first-child{border-top:0}.rw th,.rw td{display:block;border:0;padding:4px 0;width:auto}.rw td::before{display:block;font-weight:700;color:var(--mute);font-size:12px}.rw td.r::before{content:"읽는 것"}.rw td.n::before{content:"하지 않는 것"}html[data-lang=en] .rw td.r::before{content:"Reads"}html[data-lang=en] .rw td.n::before{content:"Won't do"}}
+@media (max-width:640px){.rw thead{display:none}.rw tr{display:block;border-top:2px solid var(--line);padding:14px 18px}.rw tbody tr:first-child{border-top:0}.rw th,.rw td,.rw tbody th{display:block;border:0;padding:4px 0;width:auto}.rw td::before{display:block;font-weight:700;color:var(--mute);font-size:12px}.rw td.r::before{content:"읽는 것"}.rw td.n::before{content:"하지 않는 것"}html[data-lang=en] .rw td.r::before{content:"Reads"}html[data-lang=en] .rw td.n::before{content:"Won't do"}}
 .need h2{text-align:center}
 .steps{position:relative;list-style:none;margin:60px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .steps::before{content:"";position:absolute;left:-10%;right:-10%;top:-8px;height:80px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 80' preserveAspectRatio='none'%3E%3Cpath d='M0 40 C75 0 125 0 200 40 S325 80 400 40 S525 0 600 40' fill='none' stroke='%232b3bea' stroke-width='22' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
@@ -471,14 +471,15 @@ html[data-lang=en] .row{font-family:var(--en-d);text-transform:uppercase}
     <h1><span lang="ko">귀찮은 일은<br>카나에게.</span><span lang="en">Leave the chores<br>to Kana.</span></h1>
     <div class="btns">
       <a class="pill dark" data-buy><span lang="ko">구매하기 · 19달러</span><span lang="en">Buy · $19</span></a>
+      <a class="pill" href="download/" data-trial><span lang="ko">무료로 7일 써 보기</span><span lang="en">Try free for 7 days</span></a>
       <a class="pill" href="#real"><span lang="ko">실제 화면 보기</span><span lang="en">See it on a Mac</span></a>
-      <span class="pill soonpill" aria-disabled="true"><span lang="ko">Windows · 곧 만나요</span><span lang="en">Windows · Coming soon</span></span>
     </div>
     <p class="note"><span lang="ko">한 번 말하면, 메일·일정·자료 찾기는 카나가 해 둬요.<br><s>24달러</s> → 출시 할인 <span class="nb">19달러</span> · 한 번 사면 끝</span><span lang="en">Say it once. Kana handles the mail, calendar and research while you keep working.<br><s>$24</s> → launch price $19 · pay once</span></p>
     <ul class="trust">
       <li><span lang="ko">Apple 공증 앱</span><span lang="en">Notarized by Apple</span></li>
       <li><span lang="ko">보내기·결제·삭제는 먼저 물어요</span><span lang="en">Asks before it sends, pays or deletes</span></li>
       <li><span lang="ko">우리 서버 없음</span><span lang="en">No Kana server</span></li>
+      <li><span lang="ko">7일 무료 체험</span><span lang="en">7-day free trial</span></li>
       <li><span lang="ko">14일 안 환불</span><span lang="en">14-day refund</span></li>
     </ul>
     <a class="trust-more" href="#trust"><span lang="ko">무엇을 읽고, 무엇을 안 하는지 →</span><span lang="en">What she reads, and what she won't do →</span></a><br>
@@ -597,8 +598,8 @@ html[data-lang=en] .row{font-family:var(--en-d);text-transform:uppercase}
         <thead><tr><th scope="col"><span lang="ko">어디</span><span lang="en">Where</span></th><th scope="col"><span lang="ko">읽는 것</span><span lang="en">What she reads</span></th><th scope="col"><span lang="ko">하지 않는 것</span><span lang="en">What she won't do</span></th></tr></thead>
         <tbody>
           <tr><th scope="row"><span lang="ko">메일</span><span lang="en">Mail</span></th>
-            <td class="r"><span lang="ko">맥 메일 앱의 메일. 부탁했을 때, 또는 당신이 걸어 둔 「지켜보기」가 확인할 때만.</span><span lang="en">Mail in the Mac Mail app, when you ask or when a watch you set up checks.</span></td>
-            <td class="n"><span lang="ko">지우기·읽음 표시 바꾸기는 기능이 아예 없어요. 보내기·답장·전달은 꾹 눌러 승인해야 나가요.</span><span lang="en">Deleting or marking mail isn't built in at all. Sending, replying and forwarding need a press and hold.</span></td></tr>
+            <td class="r"><span lang="ko">맥 메일 앱의 메일, 또는 Gmail 웹(카나 브라우저로 읽기만). 부탁했을 때, 또는 당신이 걸어 둔 「지켜보기」가 확인할 때만.</span><span lang="en">Mail in the Mac Mail app, or Gmail on the web (read only, in Kana's browser). Only when you ask, or when a watch you set up checks.</span></td>
+            <td class="n"><span lang="ko">지우기·읽음 표시 바꾸기는 기능이 아예 없어요. 보내기·답장·전달은 꾹 눌러 승인해야 나가요. Gmail 은 쓰기 창만 띄우고 보내기는 당신이 눌러요.</span><span lang="en">Deleting or marking mail isn't built in at all. Sending, replying and forwarding need a press and hold. With Gmail she only opens a compose window; you press Send.</span></td></tr>
           <tr><th scope="row"><span lang="ko">문자</span><span lang="en">Messages</span></th>
             <td class="r"><span lang="ko">받은 문자. 「전체 디스크 접근」을 당신이 켰을 때만.</span><span lang="en">Messages you received, only after you turn on Full Disk Access.</span></td>
             <td class="n"><span lang="ko">보내기는 꾹 눌러 승인해야 해요. 하나 예외: 지켜보기 알림을 아이폰으로 받게 켜 두면, 당신 자신에게만 한 줄 보내요.</span><span lang="en">Sending needs a press and hold. One exception: if you turn on iPhone alerts for a watch, she texts one line to you only.</span></td></tr>
@@ -628,8 +629,8 @@ html[data-lang=en] .row{font-family:var(--en-d);text-transform:uppercase}
       <div class="row w"><span lang="ko">정가</span><span lang="en">Regular</span><s>$24</s></div>
       <p class="incl"><span lang="ko"><span class="nb">맥 3대까지</span> · <span class="nb">1.x 업데이트 평생</span> · <span class="nb">옷 13벌</span> · <span class="nb">매달 내는 돈 없음</span></span><span lang="en"><span class="nb">Up to 3 Macs</span> · <span class="nb">1.x updates for life</span> · <span class="nb">13 outfits</span> · <span class="nb">no monthly fee</span></span></p>
       <p class="incl" data-code><span lang="ko">결제 화면에서 코드 <b class="code"></b></span><span lang="en">Use code <b class="code"></b> at checkout</span></p>
-      <div class="btns"><a class="pill dark" data-buy><span lang="ko">구매하기</span><span lang="en">Buy</span></a><span class="pill soonpill" aria-disabled="true"><span lang="ko">Windows · 곧 만나요</span><span lang="en">Windows · Coming soon</span></span></div>
-      <p class="fine small"><span lang="ko">무료 체험은 없어요. 14일 안에는 묻지 않고 환불해요. 결제는 Polar가 맡고, 끝나면 라이선스 키와 내려받기 링크가 바로 나와요. 지역에 따라 세금이 더해질 수 있어요.</span><span lang="en">No free trial. Refunds within 14 days, no questions asked. Polar handles payment, and your license key and download link appear right away. Tax may be added depending on where you live.</span></p>
+      <div class="btns"><a class="pill dark" data-buy><span lang="ko">구매하기</span><span lang="en">Buy</span></a><a class="pill" href="download/" data-trial><span lang="ko">무료로 7일 써 보기</span><span lang="en">Try free for 7 days</span></a><span class="pill soonpill" aria-disabled="true"><span lang="ko">Windows · 곧 만나요</span><span lang="en">Windows · Coming soon</span></span></div>
+      <p class="fine small"><span lang="ko">7일 무료 체험 · 끝나면 키 하나로 계속 · 14일 환불. 체험은 카드 없이 내려받아 열면 바로 시작되고, 끝나도 만든 파일과 기억은 그대로예요. 산 뒤 14일 안에는 묻지 않고 환불해요. 결제는 Polar가 맡고, 끝나면 라이선스 키와 내려받기 링크가 바로 나와요. 지역에 따라 세금이 더해질 수 있어요.</span><span lang="en">7-day free trial · one key to keep going · 14-day refund. The trial starts when you download and open Kana, no card needed, and your files and memories stay when it ends. Refunds within 14 days of purchase, no questions asked. Polar handles payment, and your license key and download link appear right away. Tax may be added depending on where you live.</span></p>
     </div>
   </div>
 </section>
@@ -671,9 +672,9 @@ html[data-lang=en] .row{font-family:var(--en-d);text-transform:uppercase}
       <details><summary><span lang="ko">AI 값은 따로 드나요?</span><span lang="en">Do I pay for the AI separately?</span></summary><div class="a">
         <p><span lang="ko">네. AI 값은 카나 값에 들어 있지 않아요. 카나는 이 맥의 Claude Code로 생각해요. Claude Pro·Max 구독이 있으면 그 구독 안에서 쓰고, API 키면 쓴 만큼 당신의 Anthropic 계정에 청구돼요.</span><span lang="en">Yes. AI isn't included in Kana's price. Kana thinks with Claude Code on this Mac: with a Claude Pro or Max plan it runs within your plan, and with an API key usage is billed to your Anthropic account.</span></p></div></details>
       <details><summary><span lang="ko">무료 체험이 있나요?</span><span lang="en">Is there a free trial?</span></summary><div class="a">
-        <p><span lang="ko">없어요. 대신 산 날부터 14일 안에는 이유를 묻지 않고 환불해요. <a href="refund.html" data-keeplang>환불 정책</a></span><span lang="en">No. Instead, you can get a full refund within 14 days of purchase, no questions asked. <a href="refund.html" data-keeplang>Refund policy</a></span></p></div></details>
+        <p><span lang="ko">네, 7일이에요. 카드 없이 <a href="download/">내려받아</a> 열면 바로 시작돼요. 체험이 끝나면 라이선스 키를 넣어 이어 쓰고, 만든 파일과 기억은 그대로 남아요. 산 뒤 14일 안에는 이유를 묻지 않고 환불도 해요. <a href="refund.html" data-keeplang>환불 정책</a></span><span lang="en">Yes, 7 days. <a href="download/">Download Kana</a> and open it, no card needed. When the trial ends, enter a license key to keep going; your files and memories stay. You can also get a full refund within 14 days of purchase, no questions asked. <a href="refund.html" data-keeplang>Refund policy</a></span></p></div></details>
       <details><summary><span lang="ko">어떻게 설치하나요?</span><span lang="en">How do I install it?</span></summary><div class="a">
-        <p><span lang="ko">결제가 끝나면 <span class="nb">Kana-2026.11.27.dmg</span>를 내려받아 열고, <span class="nb">Kana</span>를 응용 프로그램 폴더로 끌어 놓으세요. 처음 켜면 받은 라이선스 키를 넣어요.</span><span lang="en">After checkout, download <span class="nb">Kana-2026.11.27.dmg</span>, open it, and drag Kana into your Applications folder. Enter your license key the first time you open it.</span></p></div></details>
+        <p><span lang="ko"><a href="download/">카나 DMG</a>를 내려받아 열고, <span class="nb">Kana</span>를 응용 프로그램 폴더로 끌어 놓으세요. 처음 켜면 7일 체험이 바로 시작되고, 산 뒤에는 받은 라이선스 키를 넣어요.</span><span lang="en"><a href="download/">Download the Kana DMG</a>, open it, and drag Kana into your Applications folder. The 7-day trial starts the first time you open it; after you buy, enter your license key.</span></p></div></details>
       <details><summary><span lang="ko">맥 몇 대에서 쓸 수 있나요?</span><span lang="en">How many Macs can I use it on?</span></summary><div class="a">
         <p><span lang="ko">키 하나로 3대예요. 맥을 바꾸면 카나 설정의 「이 맥에서 키 빼기」로 자리를 돌려받아요.</span><span lang="en">Three per key. When you change Macs, use “Remove key from this Mac” in Kana's settings to free the seat.</span></p></div></details>
       <details><summary><span lang="ko">내 메일과 파일은 어디로 가나요?</span><span lang="en">Where do my mail and files go?</span></summary><div class="a">
