@@ -89,7 +89,7 @@ Name note: Kana the Mac AI agent lives at heykana.app. It is not related to HeyK
 | Lives on the desktop | Yes, always | Yes | No, a window you open | No |
 | Does errands (mail, messages, calendar, reminders, files, web, music) | Yes, through Claude Code | No, shows agent status | Answers; limited actions | Yes, by driving the screen |
 | Asks before sending, paying, deleting | Always, approval card | — | Varies | Varies |
-| Price | One-time US$19–24 + your own AI usage | Mostly free | Subscription | Subscription |
+| Price | One-time, launch price US$19 (regular US$24) + your own AI usage | Mostly free | Subscription | Subscription |
 
 ## FAQ
 
@@ -100,7 +100,7 @@ Kana is an AI agent for Mac that takes everyday chores off your hands. She is an
 Yes. She is not a chatbot that only answers; she is an AI agent that gets work done on your Mac. Through Claude Code she handles multi-step errands on her own (drafting replies, checking your calendar, finding files, looking things up on the web) and reports back in one line. Only outward-facing actions (sending, paying, deleting) stop at an approval card for your OK.
 
 ### How is Kana different from other AI agents and apps?
-KanaDesktop pets for coding agentsChat assistant appsComputer-use AI agents Always on the desktopYesYesA window you openNo, in a window or the cloud Does the errandsMail, calendar, files, webShows status onlyMostly answersYes, by driving the screen Asks before send or payAlways, approval card—VariesVaries PriceOne-time $19–24 + your own AI usageMostly freeSubscriptionUsually a subscription
+KanaDesktop pets for coding agentsChat assistant appsComputer-use AI agents Always on the desktopYesYesA window you openNo, in a window or the cloud Does the errandsMail, calendar, files, webShows status onlyMostly answersYes, by driving the screen Asks before send or payAlways, approval card—VariesVaries PriceOne-time · launch price $19 (regular $24) + your own AI usageMostly freeSubscriptionUsually a subscription
 
 ### What can Kana do?
 Calendar (see, add, move, edit, delete), Reminders, timers like “remind me in 10 minutes”, daily, weekday or weekly routines, and watching a web page or your mail to alert you only when a condition is met. In Apple Mail she reads, finds mail you haven’t answered, replies, forwards and saves attachments. She sends iMessage or SMS and reads texts you received. She also handles Contacts and Notes, finds and opens files anywhere in your home folder, makes spreadsheets, documents, slides, PDFs and images, and searches the web or books and orders in her own browser (after you approve). She can play and pause music, set the volume, open apps, run your Shortcuts and use the clipboard. You can also hold ⌘⇧1 and just say it. She works on up to three tasks at once; a fourth waits its turn.
